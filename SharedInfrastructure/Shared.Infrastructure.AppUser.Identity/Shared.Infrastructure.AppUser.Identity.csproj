@@ -5,9 +5,9 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.Extensions.Caching.Abstractions" Version="10.0.1" />
-    <PackageReference Include="Microsoft.Extensions.Identity.Core" Version="10.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Identity.Core" Version="10.0.16" />
     <PackageReference Include="Microsoft.Extensions.Identity.Stores" Version="10.0.1" />
-    <PackageReference Include="Microsoft.Extensions.Logging" Version="10.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Logging" Version="10.0.16" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\Shared.Infrastructure.AppUser\Shared.Infrastructure.AppUser.csproj" />

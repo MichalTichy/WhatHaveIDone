@@ -3,7 +3,8 @@
     <ProjectReference Include="../WhatHaveIDone.API.Models/WhatHaveIDone.API.Models.csproj" />
 </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly" Version="10.0.13" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly" Version="10.0.16" />
+    <PackageReference Include="Microsoft.Extensions.Validation" Version="10.0.16" />
     <PackageReference Include="BlazorBlueprint.Components" Version="4.2.0" />
 </ItemGroup>
   <ItemGroup><EmbeddedResource Update="Resources/Strings.resx"><Generator /><StronglyTypedLanguage>C#</StronglyTypedLanguage><StronglyTypedNamespace>WhatHaveIDone.Web.Resources</StronglyTypedNamespace><StronglyTypedClassName>Strings</StronglyTypedClassName><StronglyTypedFileName>$(IntermediateOutputPath)Strings.Designer.cs</StronglyTypedFileName><PublicClass>true</PublicClass></EmbeddedResource></ItemGroup>
