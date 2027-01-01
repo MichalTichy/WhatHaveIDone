@@ -37,7 +37,7 @@ The default URL is [http://localhost:5088](http://localhost:5088). Aspire and Co
 
 ### Monitoring
 
-Probe `/health` for availability. To export structured logs, traces and metrics from the Compose deployment, set:
+Probe `/health` for availability. Set the following deployment variables to export structured logs, traces and metrics.
 
 ```dotenv
 OTEL_EXPORTER_OTLP_ENDPOINT=https://gotcha.example.com
