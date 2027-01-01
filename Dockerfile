@@ -1,12 +1,12 @@
 FROM node:24-bookworm-slim AS node
-FROM mcr.microsoft.com/dotnet/sdk:10.0.402 AS build
+FROM mcr.microsoft.com/dotnet/sdk:10.0.405 AS build
 COPY --from=node /usr/local/ /usr/local/
 WORKDIR /source
 COPY . .
 RUN dotnet restore src/WhatHaveIDone.API/WhatHaveIDone.API.csproj
 RUN dotnet publish src/WhatHaveIDone.API/WhatHaveIDone.API.csproj -c Release --no-restore -o /publish -p:UseAppHost=false
 
-FROM mcr.microsoft.com/dotnet/aspnet:10.0.13
+FROM mcr.microsoft.com/dotnet/aspnet:10.0.16
 WORKDIR /app
 USER root
 RUN mkdir -p /data/keys /data/imports && chown -R app:app /data
