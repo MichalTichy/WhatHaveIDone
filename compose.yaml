@@ -18,6 +18,10 @@ services:
     profiles: [app]
     build: .
     environment:
+      OTEL_EXPORTER_OTLP_ENDPOINT: "${OTEL_EXPORTER_OTLP_ENDPOINT:-}"
+      OTEL_EXPORTER_OTLP_PROTOCOL: "${OTEL_EXPORTER_OTLP_PROTOCOL:-http/protobuf}"
+      OTEL_EXPORTER_OTLP_HEADERS: "${OTEL_EXPORTER_OTLP_HEADERS:-}"
+      OTEL_SERVICE_NAME: what-have-i-done
       ASPNETCORE_URLS: http://+:8080
       ConnectionStrings__DB: Host=db;Database=what_have_i_done;Username=what_have_i_done;Password=${POSTGRES_PASSWORD}
       DataProtection__Path: /data/keys

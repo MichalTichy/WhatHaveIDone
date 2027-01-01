@@ -35,6 +35,18 @@ docker compose --profile app up -d --build --wait
 
 The default URL is [http://localhost:5088](http://localhost:5088). Aspire and Compose use separate database volumes. Stop the Aspire application before starting the Compose application on the same port. Compose persists both database data and ASP.NET Core Data Protection keys. The Compose image uses a Release build. Register an account through the UI to get started.
 
+### Monitoring
+
+Probe `/health` for availability. To export structured logs, traces and metrics from the Compose deployment, set:
+
+```dotenv
+OTEL_EXPORTER_OTLP_ENDPOINT=https://gotcha.example.com
+OTEL_EXPORTER_OTLP_PROTOCOL=http/protobuf
+OTEL_EXPORTER_OTLP_HEADERS=Authorization=Bearer%20YOUR_INGEST_KEY
+```
+
+Use the Gotcha server ingest key in the deployment environment. The endpoint is the HTTPS base URL. Leave the endpoint empty to disable export. [Gotcha OTLP ingestion](https://getgotcha.ru/en/docs/logs/#otlp-post-v1logs)
+
 ## Build and test
 
 With `.env` configured for Compose, run:
